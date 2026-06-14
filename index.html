@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mechanika bez zgadywania | Projekt strony warsztatu</title>
+    <meta
+      name="description"
+      content="Surowy, filmowy projekt strony warsztatu samochodowego: mocny hero, industrialny klimat, konkretne usługi i uczciwie wydzielone miejsce na dane z Google Maps."
+    />
+    <meta name="theme-color" content="#050506" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:title" content="Mechanika bez zgadywania | Projekt strony warsztatu" />
+    <meta
+      property="og:description"
+      content="Nowoczesny, wyrazisty landing dla warsztatu samochodowego. Surowy klimat pracy, ciężkie światło, metal, smar i czytelny proces naprawy."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Teko:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" href="assets/hero-mechanic.jpg" as="image" type="image/jpeg" />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true">
+      <div class="atmosphere__glow atmosphere__glow--left"></div>
+      <div class="atmosphere__glow atmosphere__glow--right"></div>
+      <div class="atmosphere__grid"></div>
+      <div class="atmosphere__noise"></div>
+    </div>
+
+    <a class="skip-link" href="#main">Przejdź do treści</a>
+
+    <header class="site-header" id="header">
+      <div class="container header__inner">
+        <a class="brand" href="#start" aria-label="Początek strony">
+          <span class="brand__meta">projekt koncepcyjny</span>
+          <strong>MECHANIK.</strong>
+        </a>
+
+        <nav class="site-nav nav-desktop" aria-label="Nawigacja główna">
+          <a href="#uslugi">Usługi</a>
+          <a href="#proces">Proces</a>
+          <a href="#zaufanie">Zaufanie</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+
+        <div class="header__cta">
+          <a class="btn btn--ghost" href="#zaufanie">Google Maps</a>
+          <a class="btn btn--primary" href="#kontakt-form">Umów diagnozę</a>
+        </div>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Otwórz menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="overlay" id="overlay" hidden></div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Menu mobilne">
+      <a href="#uslugi">Usługi</a>
+      <a href="#proces">Proces</a>
+      <a href="#zaufanie">Zaufanie</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="btn btn--primary" href="#kontakt-form">Umów diagnozę</a>
+    </nav>
+
+    <main id="main">
+      <section class="hero" id="start" aria-labelledby="hero-title">
+        <div class="hero__media-wrap" aria-hidden="true">
+          <div class="hero__media">
+              <img
+              src="assets/hero-mechanic.jpg"
+              alt=""
+              width="1672"
+              height="941"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </div>
+          <div class="hero__veil"></div>
+          <div class="hero__grain"></div>
+          <div class="hero__glint"></div>
+        </div>
+
+        <div class="container hero__content">
+          <div class="hero__copy">
+            <p class="section-kicker">warsztat samochodowy / ciemny koncept premium</p>
+            <h1 id="hero-title">
+              <span class="hero__title-line">Mechanika bez</span>
+              <span class="hero__title-line">zgadywania.</span>
+            </h1>
+            <p class="hero__lead">
+              Diagnoza. Naprawa. Powrót na drogę. Tu liczy się doświadczenie, precyzja i dobrze wykonana robota.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary btn--pulse" href="#kontakt-form">Zadzwoń i opisz problem</a>
+              <a class="btn btn--ghost" href="#uslugi">Zobacz zakres pracy</a>
+            </div>
+
+            <ul class="hero__signals" aria-label="Najważniejsze założenia">
+              <li>Najpierw przyczyna. Potem rozwiązanie.</li>
+              <li>Bez sterylnego salonu i pustych obietnic.</li>
+              <li>Surowy warsztatowy klimat, ale zaufanie premium.</li>
+            </ul>
+          </div>
+
+          <aside class="hero__panel reveal">
+            <p class="hero__panel-label">Pod realny warsztat</p>
+            <h2>Ta wersja nie udaje konkretnej siedziby.</h2>
+            <p>
+              Zdjęcia budują charakter pracy mechanika. Nazwa firmy, adres, telefon, godziny i opinie podpinamy później z prawdziwej wizytówki Google.
+            </p>
+            <dl class="hero__panel-list">
+              <div>
+                <dt>Dane firmy</dt>
+                <dd>Nazwa, adres i kontakt z Google Maps</dd>
+              </div>
+              <div>
+                <dt>Dowód zaufania</dt>
+                <dd>Ocena, liczba opinii i cytaty 1:1</dd>
+              </div>
+              <div>
+                <dt>Ton strony</dt>
+                <dd>Rzemiosło, precyzja, ciężka robota</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <div class="hero__diagnostic" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </section>
+
+      <section class="impact-strip reveal" aria-labelledby="impact-title">
+        <div class="container impact-strip__inner">
+          <div>
+            <p class="section-kicker">Założenie projektu</p>
+            <h2 id="impact-title">Najpierw klimat pracy. Potem fakty z wizytówki.</h2>
+          </div>
+          <p>
+            Ten układ celowo rozdziela reprezentacyjne zdjęcia od realnych informacji o firmie. Dzięki temu strona może wyglądać mocno od pierwszej wersji, bez udawania reportażu z miejsca, którego jeszcze nie sfotografowano profesjonalnie.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section--manifesto" aria-labelledby="manifesto-title">
+        <div class="container manifesto">
+          <div class="manifesto__copy reveal">
+            <p class="section-kicker">Komunikacja</p>
+            <h2 id="manifesto-title">Nie sprzedajemy przypadkowych części.</h2>
+            <p class="manifesto__quote">
+              Najpierw diagnozujemy problem, później proponujemy rozwiązanie.
+            </p>
+            <p>
+              Ta strona nie ma pachnieć katalogiem. Ma pachnieć metalem, światłem warsztatowym, olejem i spokojem człowieka, który wie, co dzieje się pod maską.
+            </p>
+          </div>
+
+          <figure class="media-card reveal" data-parallax="0.08">
+            <img
+              src="assets/detail-hands.jpg"
+              alt="Zbliżenie na zabrudzone rękawice mechanika dokręcającego element silnika kluczem."
+              width="1672"
+              height="941"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>Detal pracy. Bez pozy. Bez scenografii.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section section--services" id="uslugi" aria-labelledby="services-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Zakres usług</p>
+            <h2 id="services-title">Rzeczy, które kierowca czuje od razu.</h2>
+            <p>
+              Krótkie komunikaty, duże kontrasty i układ, który wygląda jak warsztat w ruchu, nie jak gotowy katalog części.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card service-card--feature reveal" data-index="01">
+              <div class="service-card__copy">
+                <p class="service-card__eyebrow">Diagnostyka / przyczyna</p>
+                <h3>Najpierw szukamy źródła problemu.</h3>
+                <p>
+                  Bez wymieniania elementów na próbę. Najpierw objaw, potem pomiar, wniosek i decyzja, czy naprawa naprawdę ma sens.
+                </p>
+                <ul class="service-card__tags" aria-label="Zakres diagnostyki">
+                  <li>objawy</li>
+                  <li>testy</li>
+                  <li>czytelny plan</li>
+                </ul>
+              </div>
+              <div class="service-card__visual">
+                <img
+                  src="assets/detail-brakes.jpg"
+                  alt="Mechanik pracuje przy aucie na podnośniku i sprawdza układ hamulcowy."
+                  width="1672"
+                  height="941"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </article>
+
+            <article class="service-card reveal" data-index="02">
+              <p class="service-card__eyebrow">Hamulce i zawieszenie</p>
+              <h3>Auto ma być pewne na drodze, nie tylko ciche na postoju.</h3>
+              <p>Tarcze, klocki, luzy, stuki i elementy, które decydują o prowadzeniu.</p>
+            </article>
+
+            <article class="service-card reveal" data-index="03">
+              <p class="service-card__eyebrow">Silnik i napęd</p>
+              <h3>Gdy coś pracuje nierówno, szukamy powodu, nie wymówki.</h3>
+              <p>Układ napędowy, nieszczelności, osprzęt i mechanika, które wpływają na codzienną jazdę.</p>
+            </article>
+
+            <article class="service-card reveal" data-index="04">
+              <p class="service-card__eyebrow">Serwis eksploatacyjny</p>
+              <h3>Olej, filtry i płyny bez pośpiechu i bez fuszerki.</h3>
+              <p>Rzeczy podstawowe robi się tu tak samo rzetelnie jak naprawy cięższe i bardziej brudne.</p>
+            </article>
+
+            <article class="service-card reveal" data-index="05">
+              <p class="service-card__eyebrow">Elektryka i czujniki</p>
+              <h3>Kontrolka to objaw. Prawdziwy problem siedzi głębiej.</h3>
+              <p>Diagnoza błędów, osprzętu i elementów, które potrafią mieszać w pracy całego auta.</p>
+            </article>
+
+            <article class="service-card reveal" data-index="06">
+              <p class="service-card__eyebrow">Układ chłodzenia i klima</p>
+              <h3>Temperatura, szczelność i komfort też wymagają precyzji.</h3>
+              <p>Nie tylko naprawa awarii, ale też kontrola tego, co ma pracować stabilnie i długo.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--process" id="proces" aria-labelledby="process-title">
+        <div class="container process">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Jak wygląda naprawa</p>
+            <h2 id="process-title">Jasny proces zamiast zgadywania przy ladzie.</h2>
+            <p>
+              Kierowca ma od razu czuć, że trafia do ludzi, którzy wiedzą, jak przełożyć objaw na konkretne działanie.
+            </p>
+          </div>
+
+          <ol class="process-list">
+            <li class="process-step reveal">
+              <span class="process-step__index">01</span>
+              <h3>Opisujesz objaw</h3>
+              <p>Co słychać, kiedy problem wraca i w jakich warunkach auto zaczyna zachowywać się inaczej.</p>
+            </li>
+            <li class="process-step reveal">
+              <span class="process-step__index">02</span>
+              <h3>Warsztat sprawdza przyczynę</h3>
+              <p>Bez strzelania częściami. Najpierw pomiar, oględziny i weryfikacja, co naprawdę wymaga pracy.</p>
+            </li>
+            <li class="process-step reveal">
+              <span class="process-step__index">03</span>
+              <h3>Dostajesz konkretną decyzję</h3>
+              <p>Co robimy teraz, co można odłożyć i gdzie kończy się sens ekonomiczny naprawy.</p>
+            </li>
+            <li class="process-step reveal">
+              <span class="process-step__index">04</span>
+              <h3>Odbierasz auto z jasnym wynikiem</h3>
+              <p>Bez mglistych opowieści. Po prostu wiadomo, co zostało zrobione i dlaczego.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section--credibility" id="zaufanie" aria-labelledby="credibility-title">
+        <div class="container credibility">
+          <div class="credibility__intro reveal">
+            <p class="section-kicker">Wiarygodność</p>
+            <h2 id="credibility-title">Zaufanie bierzemy z faktów, nie z obietnic.</h2>
+            <p>
+              Kiedy mamy link do konkretnej wizytówki, ta sekcja pokazuje realną ocenę, liczbę opinii, godziny, telefon, lokalizację i cytaty klientów bez przepisywania ich na marketingowy język.
+            </p>
+          </div>
+
+          <!-- Po wskazaniu konkretnej wizytówki Google ten moduł można podmienić na realne dane firmy. -->
+          <div class="google-shell reveal">
+            <div class="google-shell__top">
+              <span class="google-shell__badge">Google Maps</span>
+              <span class="google-shell__state">tryb demonstracyjny</span>
+            </div>
+
+            <div class="google-shell__stats">
+              <div>
+                <span>Nazwa warsztatu</span>
+                <strong>podpinamy z wizytówki</strong>
+              </div>
+              <div>
+                <span>Adres i dojazd</span>
+                <strong>realna lokalizacja klienta</strong>
+              </div>
+              <div>
+                <span>Ocena i opinie</span>
+                <strong>cytaty 1:1 z Google</strong>
+              </div>
+              <div>
+                <span>Godziny i telefon</span>
+                <strong>bez ukrywania kontaktu</strong>
+              </div>
+            </div>
+
+            <div class="google-shell__reviews">
+              <article class="review-shell">
+                <p class="review-shell__label">Opinia 01</p>
+                <p>
+                  Tu pojawia się realny cytat klienta z Google Maps, razem z datą i źródłem. Bez wymyślonych rekomendacji.
+                </p>
+              </article>
+              <article class="review-shell">
+                <p class="review-shell__label">Opinia 02</p>
+                <p>
+                  Moduł ma budować wiarygodność prawdziwym głosem klientów, nie sztucznym testimonialem pisanym pod reklamę.
+                </p>
+              </article>
+            </div>
+
+            <div class="map-shell" aria-hidden="true">
+              <span>MAPA / DOJAZD</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--contact" id="kontakt" aria-labelledby="contact-title">
+        <div class="container contact">
+          <div class="contact__copy reveal">
+            <p class="section-kicker">Kontakt i CTA</p>
+            <h2 id="contact-title">Zadzwoń i opisz problem. Resztę bierze warsztat.</h2>
+            <p>
+              W finalnej wersji wpinamy tu prawdziwy numer, godziny otwarcia, mapę i prosty proces umówienia wizyty. W tym koncepcie pokazuję gotowy układ i ton komunikacji.
+            </p>
+
+            <div class="contact__facts">
+              <div>
+                <span>Telefon</span>
+                <strong>z wizytówki Google</strong>
+              </div>
+              <div>
+                <span>Godziny</span>
+                <strong>czytelne od razu w hero i kontakcie</strong>
+              </div>
+              <div>
+                <span>Mapa</span>
+                <strong>realna lokalizacja, bez fikcyjnego budynku</strong>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form">
+            <p class="contact-form__eyebrow">formularz demonstracyjny</p>
+            <label>
+              Imię
+              <input type="text" name="name" placeholder="Jak mamy się do Ciebie zwracać?" />
+            </label>
+            <label>
+              Telefon
+              <input type="tel" name="phone" placeholder="Numer do oddzwonienia" />
+            </label>
+            <label>
+              Co dzieje się z autem?
+              <textarea
+                name="problem"
+                rows="5"
+                placeholder="Np. stuki przy hamowaniu, kontrolka silnika, nierówna praca na zimno."
+              ></textarea>
+            </label>
+            <button class="btn btn--primary btn--wide" type="submit">Wyślij opis problemu</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p>Projekt demonstracyjny dla branży mechanicznej. Po wskazaniu konkretnego warsztatu podpinamy realne dane z Google Maps.</p>
+        <a href="#start">Wróć na górę</a>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
