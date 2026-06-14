@@ -136,7 +136,7 @@
       if (!formStatus) return;
 
       formStatus.textContent =
-        "To wersja demonstracyjna. Po wyborze konkretnego warsztatu podpinamy prawdziwy numer, mapę i endpoint formularza.";
+        "Formularz jest jeszcze demonstracyjny. Najszybciej skontaktujesz się z AUTO MIG telefonicznie: 693 983 010.";
     });
   }
 })();

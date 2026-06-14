@@ -3,18 +3,18 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Mechanika bez zgadywania | Projekt strony warsztatu</title>
+    <title>AUTO MIG | Stacja kontroli pojazdów i warsztat samochodowy</title>
     <meta
       name="description"
-      content="Surowy, filmowy projekt strony warsztatu samochodowego: mocny hero, industrialny klimat, konkretne usługi i uczciwie wydzielone miejsce na dane z Google Maps."
+      content="AUTO MIG w Tyrawie Wołoskiej: stacja kontroli pojazdów i warsztat samochodowy. Siemuszowa 21, tel. 693 983 010, Google Maps 5,0 / 23 opinie."
     />
     <meta name="theme-color" content="#050506" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pl_PL" />
-    <meta property="og:title" content="Mechanika bez zgadywania | Projekt strony warsztatu" />
+    <meta property="og:title" content="AUTO MIG | Stacja kontroli pojazdów i warsztat samochodowy" />
     <meta
       property="og:description"
-      content="Nowoczesny, wyrazisty landing dla warsztatu samochodowego. Surowy klimat pracy, ciężkie światło, metal, smar i czytelny proces naprawy."
+      content="AUTO MIG, Siemuszowa 21, 38-535 Tyrawa Wołoska. Stacja kontroli pojazdów, warsztat samochodowy, realne dane z Google Maps i mocny warsztatowy klimat."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -24,6 +24,47 @@
     />
     <link rel="preload" href="assets/hero-mechanic.jpg" as="image" type="image/jpeg" />
     <link rel="stylesheet" href="css/main.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": ["LocalBusiness", "AutoRepair"],
+        "name": "AUTO MIG Stacja kontroli pojazdów + Warsztat samochodowy",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Siemuszowa 21",
+          "postalCode": "38-535",
+          "addressLocality": "Tyrawa Wołoska",
+          "addressCountry": "PL"
+        },
+        "telephone": "+48693983010",
+        "sameAs": ["https://maps.app.goo.gl/ZfDCZmJ1SifWtudc9?g_st=aw"],
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 49.5963647,
+          "longitude": 22.3238873
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5.0",
+          "reviewCount": "23"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "08:00",
+            "closes": "17:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "08:00",
+            "closes": "15:00"
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div class="atmosphere" aria-hidden="true">
@@ -37,9 +78,9 @@
 
     <header class="site-header" id="header">
       <div class="container header__inner">
-        <a class="brand" href="#start" aria-label="Początek strony">
-          <span class="brand__meta">projekt koncepcyjny</span>
-          <strong>MECHANIK.</strong>
+        <a class="brand" href="#start" aria-label="AUTO MIG - początek strony">
+          <span class="brand__meta">Tyrawa Wołoska</span>
+          <strong>AUTO MIG.</strong>
         </a>
 
         <nav class="site-nav nav-desktop" aria-label="Nawigacja główna">
@@ -50,8 +91,14 @@
         </nav>
 
         <div class="header__cta">
-          <a class="btn btn--ghost" href="#zaufanie">Google Maps</a>
-          <a class="btn btn--primary" href="#kontakt-form">Umów diagnozę</a>
+          <a
+            class="btn btn--ghost"
+            href="https://maps.app.goo.gl/ZfDCZmJ1SifWtudc9?g_st=aw"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Google Maps</a
+          >
+          <a class="btn btn--primary" href="tel:+48693983010">Zadzwoń: 693 983 010</a>
         </div>
 
         <button
@@ -76,14 +123,15 @@
       <a href="#proces">Proces</a>
       <a href="#zaufanie">Zaufanie</a>
       <a href="#kontakt">Kontakt</a>
-      <a class="btn btn--primary" href="#kontakt-form">Umów diagnozę</a>
+      <a href="https://maps.app.goo.gl/ZfDCZmJ1SifWtudc9?g_st=aw" target="_blank" rel="noopener noreferrer">Google Maps</a>
+      <a class="btn btn--primary" href="tel:+48693983010">Zadzwoń</a>
     </nav>
 
     <main id="main">
       <section class="hero" id="start" aria-labelledby="hero-title">
         <div class="hero__media-wrap" aria-hidden="true">
           <div class="hero__media">
-              <img
+            <img
               src="assets/hero-mechanic.jpg"
               alt=""
               width="1672"
@@ -99,45 +147,51 @@
 
         <div class="container hero__content">
           <div class="hero__copy">
-            <p class="section-kicker">warsztat samochodowy / ciemny koncept premium</p>
+            <p class="section-kicker">AUTO MIG / Tyrawa Wołoska / stacja kontroli + warsztat</p>
             <h1 id="hero-title">
               <span class="hero__title-line">Mechanika bez</span>
               <span class="hero__title-line">zgadywania.</span>
             </h1>
             <p class="hero__lead">
-              Diagnoza. Naprawa. Powrót na drogę. Tu liczy się doświadczenie, precyzja i dobrze wykonana robota.
+              Stacja kontroli pojazdów i warsztat samochodowy przy Siemuszowej 21. Diagnoza. Naprawa. Powrót na drogę.
             </p>
 
             <div class="hero__actions">
-              <a class="btn btn--primary btn--pulse" href="#kontakt-form">Zadzwoń i opisz problem</a>
-              <a class="btn btn--ghost" href="#uslugi">Zobacz zakres pracy</a>
+              <a class="btn btn--primary btn--pulse" href="tel:+48693983010">Zadzwoń i opisz problem</a>
+              <a
+                class="btn btn--ghost"
+                href="https://maps.app.goo.gl/ZfDCZmJ1SifWtudc9?g_st=aw"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Otwórz w Google Maps</a
+              >
             </div>
 
-            <ul class="hero__signals" aria-label="Najważniejsze założenia">
-              <li>Najpierw przyczyna. Potem rozwiązanie.</li>
-              <li>Bez sterylnego salonu i pustych obietnic.</li>
-              <li>Surowy warsztatowy klimat, ale zaufanie premium.</li>
+            <ul class="hero__signals" aria-label="Najważniejsze informacje">
+              <li>5,0 / 23 opinie w Google Maps.</li>
+              <li>Siemuszowa 21, 38-535 Tyrawa Wołoska.</li>
+              <li>Pn-Pt 08:00-17:00 · Sob 08:00-15:00.</li>
             </ul>
           </div>
 
           <aside class="hero__panel reveal">
-            <p class="hero__panel-label">Pod realny warsztat</p>
-            <h2>Ta wersja nie udaje konkretnej siedziby.</h2>
+            <p class="hero__panel-label">Dane z Google Maps</p>
+            <h2>Prawdziwe dane. Reprezentacyjne kadry.</h2>
             <p>
-              Zdjęcia budują charakter pracy mechanika. Nazwa firmy, adres, telefon, godziny i opinie podpinamy później z prawdziwej wizytówki Google.
+              Fakty na stronie bierzemy z wizytówki AUTO MIG. Zdjęcia budują klimat pracy mechanika, ale nie udają wnętrza konkretnego warsztatu.
             </p>
             <dl class="hero__panel-list">
               <div>
-                <dt>Dane firmy</dt>
-                <dd>Nazwa, adres i kontakt z Google Maps</dd>
+                <dt>Nazwa i kategoria</dt>
+                <dd>AUTO MIG · stacja kontroli pojazdów + warsztat samochodowy</dd>
               </div>
               <div>
-                <dt>Dowód zaufania</dt>
-                <dd>Ocena, liczba opinii i cytaty 1:1</dd>
+                <dt>Kontakt</dt>
+                <dd><a href="tel:+48693983010">693 983 010</a> · wejście dostępne dla osób poruszających się na wózku</dd>
               </div>
               <div>
-                <dt>Ton strony</dt>
-                <dd>Rzemiosło, precyzja, ciężka robota</dd>
+                <dt>Godziny</dt>
+                <dd>Poniedziałek-piątek 08:00-17:00 · sobota 08:00-15:00</dd>
               </div>
             </dl>
           </aside>
@@ -153,11 +207,11 @@
       <section class="impact-strip reveal" aria-labelledby="impact-title">
         <div class="container impact-strip__inner">
           <div>
-            <p class="section-kicker">Założenie projektu</p>
-            <h2 id="impact-title">Najpierw klimat pracy. Potem fakty z wizytówki.</h2>
+            <p class="section-kicker">AUTO MIG / Google Maps</p>
+            <h2 id="impact-title">AUTO MIG ma już zaufanie. Strona ma to tylko dobrze pokazać.</h2>
           </div>
           <p>
-            Ten układ celowo rozdziela reprezentacyjne zdjęcia od realnych informacji o firmie. Dzięki temu strona może wyglądać mocno od pierwszej wersji, bez udawania reportażu z miejsca, którego jeszcze nie sfotografowano profesjonalnie.
+            Wizytówka pokazuje ocenę 5,0 i 23 opinie. Ten projekt przekłada te fakty na mocny pierwszy ekran, czytelny kontakt i porządny moduł dojazdu zamiast przypadkowej, słabej prezentacji.
           </p>
         </div>
       </section>
@@ -167,9 +221,7 @@
           <div class="manifesto__copy reveal">
             <p class="section-kicker">Komunikacja</p>
             <h2 id="manifesto-title">Nie sprzedajemy przypadkowych części.</h2>
-            <p class="manifesto__quote">
-              Najpierw diagnozujemy problem, później proponujemy rozwiązanie.
-            </p>
+            <p class="manifesto__quote">Najpierw diagnozujemy problem, później proponujemy rozwiązanie.</p>
             <p>
               Ta strona nie ma pachnieć katalogiem. Ma pachnieć metalem, światłem warsztatowym, olejem i spokojem człowieka, który wie, co dzieje się pod maską.
             </p>
@@ -195,22 +247,22 @@
             <p class="section-kicker">Zakres usług</p>
             <h2 id="services-title">Rzeczy, które kierowca czuje od razu.</h2>
             <p>
-              Krótkie komunikaty, duże kontrasty i układ, który wygląda jak warsztat w ruchu, nie jak gotowy katalog części.
+              W wizytówce Google AUTO MIG występuje jako stacja kontroli pojazdów i warsztat samochodowy, więc strona prowadzi dokładnie w ten ton: konkretnie, technicznie i bez plastiku.
             </p>
           </div>
 
           <div class="services-grid">
             <article class="service-card service-card--feature reveal" data-index="01">
               <div class="service-card__copy">
-                <p class="service-card__eyebrow">Diagnostyka / przyczyna</p>
-                <h3>Najpierw szukamy źródła problemu.</h3>
+                <p class="service-card__eyebrow">Stacja kontroli + warsztat</p>
+                <h3>Przegląd, diagnoza i naprawa w jednym miejscu.</h3>
                 <p>
-                  Bez wymieniania elementów na próbę. Najpierw objaw, potem pomiar, wniosek i decyzja, czy naprawa naprawdę ma sens.
+                  AUTO MIG łączy stację kontroli pojazdów z warsztatem samochodowym, więc klient od razu rozumie, że tu nie kończy się na szybkim spojrzeniu. Tu naprawdę pracuje się przy aucie.
                 </p>
-                <ul class="service-card__tags" aria-label="Zakres diagnostyki">
-                  <li>objawy</li>
-                  <li>testy</li>
-                  <li>czytelny plan</li>
+                <ul class="service-card__tags" aria-label="Zakres pracy">
+                  <li>przegląd</li>
+                  <li>diagnoza</li>
+                  <li>naprawa</li>
                 </ul>
               </div>
               <div class="service-card__visual">
@@ -226,33 +278,33 @@
             </article>
 
             <article class="service-card reveal" data-index="02">
+              <p class="service-card__eyebrow">Stacja kontroli pojazdów</p>
+              <h3>Badanie ma dawać pewność, nie tylko pieczątkę.</h3>
+              <p>To ważny element wiarygodności AUTO MIG i rzecz, którą warto pokazać jasno już na pierwszej stronie.</p>
+            </article>
+
+            <article class="service-card reveal" data-index="03">
+              <p class="service-card__eyebrow">Warsztat samochodowy</p>
+              <h3>Gdy coś pracuje nierówno, szukamy powodu, nie wymówki.</h3>
+              <p>Mechanika ma tu brzmieć jak fach, a nie przypadkowa wymiana części po omacku.</p>
+            </article>
+
+            <article class="service-card reveal" data-index="04">
               <p class="service-card__eyebrow">Hamulce i zawieszenie</p>
               <h3>Auto ma być pewne na drodze, nie tylko ciche na postoju.</h3>
               <p>Tarcze, klocki, luzy, stuki i elementy, które decydują o prowadzeniu.</p>
             </article>
 
-            <article class="service-card reveal" data-index="03">
-              <p class="service-card__eyebrow">Silnik i napęd</p>
-              <h3>Gdy coś pracuje nierówno, szukamy powodu, nie wymówki.</h3>
-              <p>Układ napędowy, nieszczelności, osprzęt i mechanika, które wpływają na codzienną jazdę.</p>
-            </article>
-
-            <article class="service-card reveal" data-index="04">
+            <article class="service-card reveal" data-index="05">
               <p class="service-card__eyebrow">Serwis eksploatacyjny</p>
               <h3>Olej, filtry i płyny bez pośpiechu i bez fuszerki.</h3>
               <p>Rzeczy podstawowe robi się tu tak samo rzetelnie jak naprawy cięższe i bardziej brudne.</p>
             </article>
 
-            <article class="service-card reveal" data-index="05">
-              <p class="service-card__eyebrow">Elektryka i czujniki</p>
-              <h3>Kontrolka to objaw. Prawdziwy problem siedzi głębiej.</h3>
-              <p>Diagnoza błędów, osprzętu i elementów, które potrafią mieszać w pracy całego auta.</p>
-            </article>
-
             <article class="service-card reveal" data-index="06">
-              <p class="service-card__eyebrow">Układ chłodzenia i klima</p>
-              <h3>Temperatura, szczelność i komfort też wymagają precyzji.</h3>
-              <p>Nie tylko naprawa awarii, ale też kontrola tego, co ma pracować stabilnie i długo.</p>
+              <p class="service-card__eyebrow">Kontakt i dojazd</p>
+              <h3>Tu klient ma od razu widzieć, gdzie jechać i pod jaki numer dzwonić.</h3>
+              <p>Bez chowania telefonu. Bez zgadywania godzin. Bez szukania firmy po całej mapie.</p>
             </article>
           </div>
         </div>
@@ -263,9 +315,7 @@
           <div class="section-heading reveal">
             <p class="section-kicker">Jak wygląda naprawa</p>
             <h2 id="process-title">Jasny proces zamiast zgadywania przy ladzie.</h2>
-            <p>
-              Kierowca ma od razu czuć, że trafia do ludzi, którzy wiedzą, jak przełożyć objaw na konkretne działanie.
-            </p>
+            <p>Kierowca ma od razu czuć, że trafia do ludzi, którzy wiedzą, jak przełożyć objaw na konkretne działanie.</p>
           </div>
 
           <ol class="process-list">
@@ -299,53 +349,68 @@
             <p class="section-kicker">Wiarygodność</p>
             <h2 id="credibility-title">Zaufanie bierzemy z faktów, nie z obietnic.</h2>
             <p>
-              Kiedy mamy link do konkretnej wizytówki, ta sekcja pokazuje realną ocenę, liczbę opinii, godziny, telefon, lokalizację i cytaty klientów bez przepisywania ich na marketingowy język.
+              Dla AUTO MIG mamy już konkretną wizytówkę Google Maps: ocena 5,0, 23 opinie, adres, telefon i godziny. Ta sekcja pokazuje je wprost, bez przerabiania na reklamową watę.
             </p>
           </div>
 
-          <!-- Po wskazaniu konkretnej wizytówki Google ten moduł można podmienić na realne dane firmy. -->
           <div class="google-shell reveal">
             <div class="google-shell__top">
               <span class="google-shell__badge">Google Maps</span>
-              <span class="google-shell__state">tryb demonstracyjny</span>
+              <span class="google-shell__state">AUTO MIG / 5,0 / 23 opinie</span>
             </div>
 
             <div class="google-shell__stats">
               <div>
                 <span>Nazwa warsztatu</span>
-                <strong>podpinamy z wizytówki</strong>
+                <strong>AUTO MIG</strong>
               </div>
               <div>
                 <span>Adres i dojazd</span>
-                <strong>realna lokalizacja klienta</strong>
+                <strong>Siemuszowa 21, 38-535 Tyrawa Wołoska</strong>
               </div>
               <div>
                 <span>Ocena i opinie</span>
-                <strong>cytaty 1:1 z Google</strong>
+                <strong>5,0 / 23 opinie</strong>
               </div>
               <div>
                 <span>Godziny i telefon</span>
-                <strong>bez ukrywania kontaktu</strong>
+                <strong>Pn-Pt 08:00-17:00 · Sob 08:00-15:00 · 693 983 010</strong>
               </div>
+            </div>
+
+            <div class="google-shell__actions">
+              <a class="btn btn--ghost" href="https://maps.app.goo.gl/ZfDCZmJ1SifWtudc9?g_st=aw" target="_blank" rel="noopener noreferrer">
+                Otwórz w Google Maps
+              </a>
+              <a class="btn btn--primary" href="tel:+48693983010">Zadzwoń teraz</a>
             </div>
 
             <div class="google-shell__reviews">
               <article class="review-shell">
-                <p class="review-shell__label">Opinia 01</p>
-                <p>
-                  Tu pojawia się realny cytat klienta z Google Maps, razem z datą i źródłem. Bez wymyślonych rekomendacji.
-                </p>
+                <p class="review-shell__label">Magdalena Woźniak</p>
+                <p class="review-shell__meta">Google Maps · edytowano 11 miesięcy temu</p>
+                <p>"Miła obsługa, profesjonalne podejście."</p>
               </article>
               <article class="review-shell">
-                <p class="review-shell__label">Opinia 02</p>
-                <p>
-                  Moduł ma budować wiarygodność prawdziwym głosem klientów, nie sztucznym testimonialem pisanym pod reklamę.
-                </p>
+                <p class="review-shell__label">Natalia M</p>
+                <p class="review-shell__meta">Google Maps · 10 miesięcy temu</p>
+                <p>"Najlepsza stacja kontroli pojazdów."</p>
+              </article>
+              <article class="review-shell">
+                <p class="review-shell__label">greg pc</p>
+                <p class="review-shell__meta">Google Maps · 11 miesięcy temu</p>
+                <p>"Profesjonalna i rzetelna robota."</p>
               </article>
             </div>
 
-            <div class="map-shell" aria-hidden="true">
-              <span>MAPA / DOJAZD</span>
+            <div class="map-shell">
+              <iframe
+                title="Mapa dojazdu do AUTO MIG w Tyrawie Wołoskiej"
+                src="https://www.google.com/maps?q=49.5963647,22.3238873&hl=pl&z=16&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
             </div>
           </div>
         </div>
@@ -355,29 +420,40 @@
         <div class="container contact">
           <div class="contact__copy reveal">
             <p class="section-kicker">Kontakt i CTA</p>
-            <h2 id="contact-title">Zadzwoń i opisz problem. Resztę bierze warsztat.</h2>
+            <h2 id="contact-title">Zadzwoń do AUTO MIG i opisz problem.</h2>
             <p>
-              W finalnej wersji wpinamy tu prawdziwy numer, godziny otwarcia, mapę i prosty proces umówienia wizyty. W tym koncepcie pokazuję gotowy układ i ton komunikacji.
+              Tu nie ma być żadnej zgadywanki: numer, godziny i dojazd są widoczne od razu. Najprostsza ścieżka to telefon i krótki opis, co dzieje się z autem.
             </p>
 
             <div class="contact__facts">
               <div>
                 <span>Telefon</span>
-                <strong>z wizytówki Google</strong>
+                <strong><a href="tel:+48693983010">693 983 010</a></strong>
               </div>
               <div>
                 <span>Godziny</span>
-                <strong>czytelne od razu w hero i kontakcie</strong>
+                <strong>Pn-Pt 08:00-17:00 · Sob 08:00-15:00</strong>
               </div>
               <div>
                 <span>Mapa</span>
-                <strong>realna lokalizacja, bez fikcyjnego budynku</strong>
+                <strong>
+                  <a href="https://maps.app.goo.gl/ZfDCZmJ1SifWtudc9?g_st=aw" target="_blank" rel="noopener noreferrer">
+                    Siemuszowa 21, 38-535 Tyrawa Wołoska
+                  </a>
+                </strong>
               </div>
+            </div>
+
+            <div class="contact__actions">
+              <a class="btn btn--primary" href="tel:+48693983010">Zadzwoń teraz</a>
+              <a class="btn btn--ghost" href="https://maps.app.goo.gl/ZfDCZmJ1SifWtudc9?g_st=aw" target="_blank" rel="noopener noreferrer">
+                Trasa w Google Maps
+              </a>
             </div>
           </div>
 
           <form class="contact-form reveal" id="contact-form">
-            <p class="contact-form__eyebrow">formularz demonstracyjny</p>
+            <p class="contact-form__eyebrow">formularz demonstracyjny / kontakt telefoniczny aktywny</p>
             <label>
               Imię
               <input type="text" name="name" placeholder="Jak mamy się do Ciebie zwracać?" />
@@ -403,7 +479,7 @@
 
     <footer class="site-footer">
       <div class="container site-footer__inner">
-        <p>Projekt demonstracyjny dla branży mechanicznej. Po wskazaniu konkretnego warsztatu podpinamy realne dane z Google Maps.</p>
+        <p>Dane firmy pochodzą z wizytówki Google Maps AUTO MIG. Zdjęcia na stronie mają charakter reprezentacyjny.</p>
         <a href="#start">Wróć na górę</a>
       </div>
     </footer>
